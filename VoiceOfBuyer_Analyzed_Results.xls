@@ -1,0 +1,31 @@
+Review_ID,Rating,Review,Date,Sentiment,Category,Priority
+1,1,delivery was extremely late and disappointing,2026-01-01,Negative,Delivery,High
+2,5,"excellent product quality, i love it",2026-01-02,Positive,Product Quality,Low
+3,2,the product stopped working after two days,2026-01-03,Negative,Product Quality,High
+4,4,customer support was very helpful,2026-01-04,Positive,Customer Support,Low
+5,1,my refund has not been processed yet,2026-01-05,Neutral,Refund,Low
+6,5,"amazing experience, highly recommended",2026-01-06,Positive,Other,Low
+7,2,very expensive compared to other products,2026-01-07,Neutral,Product Quality,Low
+8,3,"the product is okay, nothing special",2026-01-08,Negative,Product Quality,Medium
+9,1,the delivery service was terrible,2026-01-09,Negative,Delivery,High
+10,4,good quality and fast delivery,2026-01-10,Positive,Delivery,Low
+11,5,very happy with my purchase,2026-01-11,Positive,Other,Low
+12,2,customer service did not respond to my complaint,2026-01-12,Negative,Customer Support,High
+13,1,i received a damaged product,2026-01-13,Negative,Product Quality,High
+14,4,the price is reasonable and quality is good,2026-01-14,Positive,Product Quality,Low
+15,3,"average product, could be better",2026-01-15,Positive,Product Quality,Low
+16,1,refund process is extremely slow,2026-01-16,Neutral,Refund,Low
+17,5,fantastic service and excellent experience,2026-01-17,Positive,Customer Support,Low
+18,2,poor product quality and bad packaging,2026-01-18,Negative,Product Quality,High
+19,4,delivery was quick and product was nice,2026-01-19,Positive,Delivery,Low
+20,1,i am very disappointed with customer support,2026-01-20,Negative,Customer Support,High
+21,5,"great product, worth the money",2026-01-21,Positive,Product Quality,Low
+22,2,the product is overpriced,2026-01-22,Neutral,Product Quality,Low
+23,3,it is an average experience,2026-01-23,Neutral,Other,Low
+24,1,my order arrived very late,2026-01-24,Neutral,Delivery,Low
+25,4,helpful support team and good service,2026-01-25,Positive,Customer Support,Low
+26,5,"excellent quality, very satisfied",2026-01-26,Positive,Product Quality,Low
+27,2,i had a bad experience with the refund,2026-01-27,Negative,Refund,High
+28,1,received the wrong product,2026-01-28,Negative,Product Quality,High
+29,4,good value for money,2026-01-29,Positive,Pricing,Low
+30,3,product quality is not satisfactory,2026-01-30,Negative,Product Quality,Medium
